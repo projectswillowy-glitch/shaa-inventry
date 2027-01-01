@@ -1,0 +1,12 @@
+.env*
+!.env.docker.example
+node_modules/
+dist/
+.next/
+.qz-local/
+*.pem
+*.key
+*.pfx
+*.p12
+/frontend/data/
+/.shaa-postgres/
